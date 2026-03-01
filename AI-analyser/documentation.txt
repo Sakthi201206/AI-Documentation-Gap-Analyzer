@@ -1,0 +1,6 @@
+How to reset password
+How to change email
+How to create API key
+How to delete account
+API rate limit explanation
+User account management guide
